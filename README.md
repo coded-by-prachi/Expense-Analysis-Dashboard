@@ -1,12 +1,14 @@
 # 📊 Expense Analysis Dashboard | Microsoft Excel
 ---
+## 📌 Project Overview
+
+Interactive Excel dashboard for expense tracking, data analysis, and financial reporting using Pivot Tables, Charts, and advanced Excel features.
 
 ## 🖥️ Dashboard Preview
 
 ![Expense Dashboard](Analysis.png)
 
 ---
-
 ## 🚀 Skills Demonstrated
 
 - Microsoft Excel Dashboard Development
