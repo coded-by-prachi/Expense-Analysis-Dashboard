@@ -3,7 +3,7 @@
 
 ## 🖥️ Dashboard Preview
 
-![Expense Dashboard](Dashboard_Screenshot.png)
+![Expense Dashboard](Analysis.png)
 
 ---
 
